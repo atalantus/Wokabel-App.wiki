@@ -1,7 +1,6 @@
 # Wokabel-App Wiki
 Ein Wiki in dem ihr viele nützliche Sachen finden könnt.
-
-Damit das aber gut klappt müsst ihr auch euren Code hier dokumentieren!
+<br>Damit das aber gut klappt müsst ihr auch euren Code hier dokumentieren!
 
 ## Getting Started
 ### Android Studio
