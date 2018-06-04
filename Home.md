@@ -8,3 +8,4 @@ Ein Wiki in dem ihr viele nützliche Sachen finden könnt.
 
 ## Wokabel-App Dokumentation
 ### Klassen
+* [`class Vocable`](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen#vocable)
