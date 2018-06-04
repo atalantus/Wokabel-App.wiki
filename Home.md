@@ -3,9 +3,8 @@ Ein Wiki in dem ihr viele nützliche Sachen finden könnt.
 <br>Damit das aber gut klappt müsst ihr auch euren Code hier dokumentieren!
 
 ## Getting Started
-### Android Studio
-### GitHub
+### [Android Studio](https://github.com/atalantus/Wokabel-App/wiki/Getting-Started-%7C-Android-Studio)
+### [GitHub](https://github.com/atalantus/Wokabel-App/wiki/Getting-Started-%7C-GitHub)
 
 ## Wokabel-App Dokumentation
 ### Klassen
-### Code Conventions
