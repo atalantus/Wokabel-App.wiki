@@ -10,7 +10,7 @@ Dieser erleichtert den Umgang mit GitHub um einiges.
 
 ### Branches
 Jedes Team hat seinen eigenen Branch auf dem es arbeitet.
-<br>Um zu verstehen wie Branches funktionieren empfehle ich nochmal [dieses kurze Tutorial](https://guides.github.com/introduction/flow/)!
+<br>Um zu verstehen wie Branches funktionieren empfehle ich nochmal [**dieses kurze Tutorial**](https://guides.github.com/introduction/flow/)!
 
 ### Erstellen von User Stories, Tasks, etc.
 Über den Tab `Issues` kannst du eine neue User Story, Task, Bug oder ähnliches erstellen.
