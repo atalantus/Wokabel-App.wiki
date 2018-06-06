@@ -5,7 +5,7 @@ Eine Vokabel.
 - `ArrayList<String> values`: Die verschiedenen Antwort-Werte (z.B. `gehen, laufen, spazierengehen`)
 - `String helper`: Die Eselsbrücke
 - `int level`: Das Level der Vokabel (Je besser der User die Vokabel kann, desto höher ist das Level)
-- `String id`: Die ID der Vokabel. Beginnend mit V[VokabelNummer]. (Jede Vokabel hat eine einzigartige ID)
+- `String id`: Die ID der Vokabel. Beginnend mit `V[VokabelNummer]`.
 
 ## `class Supergroup`
 Organisiert mehrere [Subgroup](#subgroup)s.
@@ -13,7 +13,7 @@ Organisiert mehrere [Subgroup](#subgroup)s.
 ### Attribute
 - `String name`: Der Name/Identifier
 - `Hashtable<String, Subgroup> supgroups`: Die [Subgroup](#subgroup)s
-- `String id`: Die ID der Supergroup. Beginnend mit P[Nummer]
+- `String id`: Die ID der Supergroup. Beginnend mit `P[Nummer]`
 
 ## `class Subgroup`
 Eine Gruppe für bestimmte Vokabeln.
@@ -21,4 +21,4 @@ Eine Gruppe für bestimmte Vokabeln.
 ### Attribute
 - `String name`: Der Name/Identifier
 - `Hashtable<Integer, Vocable> vocables`: Die Vokabeln
-- `String id`: Die ID der Subgroup. Begginend mit B[Nummer]
+- `String id`: Die ID der Subgroup. Begginend mit `B[Nummer]`
