@@ -21,6 +21,7 @@ public class Vocable { }
 1. Bezeichner in **camelCase**: `public void einBeispiel() { }`
 <br>**Erster Buchstabe KLEIN!**
 2. Methodenbeschreibung in **JavaDoc** Kommentar:
+<br>(Ausgeschlossen sind `Getter` und `Setter`)
 ```java
 /**
  * Constructor for initiating a new Vocable
