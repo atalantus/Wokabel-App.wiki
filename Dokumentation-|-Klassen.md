@@ -20,5 +20,5 @@ Eine Gruppe für bestimmte Vokabeln.
 <br>z.B. Eine bestimmte Englisch Unit.
 ### Attribute
 - `String name`: Der Name/Identifier
-- `Hashtable<Integer, Vocable> vocables`: Die Vokabeln
+- `Hashtable<String, Vocable> vocables`: Die Vokabeln
 - `String id`: Die ID der Subgroup. Begginend mit `B[Nummer]`
