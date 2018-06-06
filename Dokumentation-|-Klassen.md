@@ -6,6 +6,9 @@ Eine Vokabel.
 - `String helper`: Die Eselsbrücke
 - `int level`: Das Level der Vokabel (Je besser der User die Vokabel kann, desto höher ist das Level)
 - `String id`: Die ID der Vokabel. Beginnend mit `V[UUID]`.
+### Methoden
+- `public Vocable(String key, ArrayList<String> values, String helper)`: Konstruktor für **NICHT VORHANDENE** Vokabel
+- `public Vocable(String key, ArrayList<String> values, String helper, String id, int level)`: Konstruktor für **VORHANDENE** Vokabel
 
 ## `class Supergroup`
 Organisiert mehrere [Subgroup](#subgroup)s.
@@ -14,6 +17,9 @@ Organisiert mehrere [Subgroup](#subgroup)s.
 - `String name`: Der Name/Identifier
 - `Hashtable<String, Subgroup> supgroups`: Die [Subgroup](#subgroup)s
 - `String id`: Die ID der Supergroup. Beginnend mit `P[UUID]`
+### Methoden
+- `public Supergroup(String name)`: Konstruktor für **NICHT VORHANDENE** Supergroup
+- `public Supergroup(String name, String id, Hashtable<String, Subgroup> subgroups)`: Konstruktor für **VORHANDENE** Supergroup
 
 ## `class Subgroup`
 Eine Gruppe für bestimmte Vokabeln.
@@ -22,3 +28,6 @@ Eine Gruppe für bestimmte Vokabeln.
 - `String name`: Der Name/Identifier
 - `Hashtable<String, Vocable> vocables`: Die Vokabeln
 - `String id`: Die ID der Subgroup. Begginend mit `B[UUID]`
+### Methoden
+- `public Subgroup(String name)`: Konstruktor für **NICHT VORHANDENE** Subgroup
+- `public Subgroup(String name, String id, Hashtable<String, Vocable> vocables)`: Konstruktor für **VORHANDENE** Subgroup
