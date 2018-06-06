@@ -1,7 +1,7 @@
 ### [Home](https://github.com/atalantus/Wokabel-App/wiki)<br/>
 ### Getting Started
-* [Android Studio](https://github.com/atalantus/Wokabel-App/wiki/Getting-Started-%7C-Android-Studio)
-* [GitHub](https://github.com/atalantus/Wokabel-App/wiki/Getting-Started-%7C-GitHub)
+* [**Android Studio**](https://github.com/atalantus/Wokabel-App/wiki/Getting-Started-%7C-Android-Studio)
+* [**GitHub**](https://github.com/atalantus/Wokabel-App/wiki/Getting-Started-%7C-GitHub)
 ### Dokumentation
-* [Klassen](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen)
-* [Code Konventionen](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Code-Konventionen)
+* [**Klassen**](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen)
+* [**Code Konventionen**](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Code-Konventionen)
