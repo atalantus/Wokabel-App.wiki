@@ -5,7 +5,7 @@ Eine Vokabel.
 - `ArrayList<String> values`: Die verschiedenen Antwort-Werte (z.B. `gehen, laufen, spazierengehen`)
 - `String helper`: Die Eselsbrücke
 - `int level`: Das Level der Vokabel (Je besser der User die Vokabel kann, desto höher ist das Level)
-- `String id`: Die ID der Vokabel. Beginnend mit `V[VokabelNummer]`.
+- `String id`: Die ID der Vokabel. Beginnend mit `V[Nummer]`.
 
 ## `class Supergroup`
 Organisiert mehrere [Subgroup](#subgroup)s.
