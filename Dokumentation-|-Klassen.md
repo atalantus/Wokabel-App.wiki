@@ -40,5 +40,5 @@ Klasse um Dateien lokal zu speichern und abzufragen. Daten bestehen dabei immer 
 - `User user`: Objekt der Klasse User, mit dem interagiert werden soll
 ### Methoden
 - `public SaveLoadPreferences(User user)`: Konstruktor, der eine Referenz auf ein Objekt der Klasse User benötigt, um in dieses Objekt die gelesenen Daten zu schreiben bzw. aus diesem die Daten abzuspeichern
-- `public void Save()`: liest Name und XP des User-Objekts aus und speichert diese ab
-- `public void Load()`: schreibt den gespeicherten Wert an XP in das User-Objekt. Sollte der Name des User-Objekts keinen gespeicherten Wert haben, werden die XP automatisch auf 100 gesetzt.
+- `public void save()`: liest Name und XP des User-Objekts aus und speichert diese ab
+- `public void load()`: schreibt den gespeicherten Wert an XP in das User-Objekt. Sollte der Name des User-Objekts keinen gespeicherten Wert haben, werden die XP automatisch auf 100 gesetzt.
