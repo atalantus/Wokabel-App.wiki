@@ -10,27 +10,27 @@ Eine Vokabel.
 - `public Vocable(String key, ArrayList<String> values, String helper)`: Konstruktor für **NICHT VORHANDENE** Vokabel
 - `public Vocable(String key, ArrayList<String> values, String helper, String id, int level)`: Konstruktor für **VORHANDENE** Vokabel
 
-## `class Supergroup`
-Organisiert mehrere [Subgroup](#subgroup)s.
-<br>z.B. Eine `Supergroup` wäre zum Beispiel "Englisch". Diese `Supergroup` enthält dann die verschiedenen Units als [Subgroup](#subgroup)s.
+## `class Language`
+Organisiert mehrere [Unit](#unit)s.
+<br>z.B. Eine `Language` wäre zum Beispiel "Englisch". Diese `Language` enthält dann die verschiedenen [Unit](#unit)s.
 ### Attribute
 - `String name`: Der Name/Identifier
-- `Hashtable<String, Subgroup> supgroups`: Die [Subgroup](#subgroup)s
-- `String id`: Die ID der Supergroup. Beginnend mit `P[UUID]`
+- `Hashtable<String, Unit> units`: Die [Unit](#unit)s
+- `String id`: Die ID der Language. Beginnend mit `L[UUID]`
 ### Methoden
-- `public Supergroup(String name)`: Konstruktor für **NICHT VORHANDENE** Supergroup
-- `public Supergroup(String name, String id, Hashtable<String, Subgroup> subgroups)`: Konstruktor für **VORHANDENE** Supergroup
+- `public Language(String name)`: Konstruktor für **NICHT VORHANDENE** Language
+- `public Language(String name, String id, Hashtable<String, Unit> units)`: Konstruktor für **VORHANDENE** Language
 
-## `class Subgroup`
+## `class Unit`
 Eine Gruppe für bestimmte Vokabeln.
 <br>z.B. Eine bestimmte Englisch Unit.
 ### Attribute
 - `String name`: Der Name/Identifier
 - `Hashtable<String, Vocable> vocables`: Die Vokabeln
-- `String id`: Die ID der Subgroup. Begginend mit `B[UUID]`
+- `String id`: Die ID der Subgroup. Begginend mit `U[UUID]`
 ### Methoden
-- `public Subgroup(String name)`: Konstruktor für **NICHT VORHANDENE** Subgroup
-- `public Subgroup(String name, String id, Hashtable<String, Vocable> vocables)`: Konstruktor für **VORHANDENE** Subgroup
+- `public Unit(String name)`: Konstruktor für **NICHT VORHANDENE** Unit
+- `public Unit(String name, String id, Hashtable<String, Vocable> vocables)`: Konstruktor für **VORHANDENE** Unit
 
 ## `class SaveLoadPreferences`
 Klasse um Dateien lokal zu speichern und abzufragen. Daten bestehen dabei immer aus einem Key(String) und den entsprechenden Daten(int)
