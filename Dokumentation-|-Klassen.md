@@ -1,4 +1,4 @@
-## `class Vocable`
+## `class Vocable` ([Issue](https://github.com/atalantus/Wokabel-App/issues/7))
 Eine Vokabel.
 ### Attribute
 - `String key`: Der Abfrage-Wert (z.B. `walk`)
@@ -10,7 +10,7 @@ Eine Vokabel.
 - `public Vocable(String key, ArrayList<String> values, String helper)`: Konstruktor für **NICHT VORHANDENE** Vokabel
 - `public Vocable(String key, ArrayList<String> values, String helper, String id, int level)`: Konstruktor für **VORHANDENE** Vokabel
 
-## `class Supergroup`
+## `class Supergroup` ([Issue](https://github.com/atalantus/Wokabel-App/issues/10))
 Organisiert mehrere [Subgroup](#subgroup)s.
 <br>z.B. Eine `Supergroup` wäre zum Beispiel "Englisch". Diese `Supergroup` enthält dann die verschiedenen Units als [Subgroup](#subgroup)s.
 ### Attribute
@@ -21,7 +21,7 @@ Organisiert mehrere [Subgroup](#subgroup)s.
 - `public Supergroup(String name)`: Konstruktor für **NICHT VORHANDENE** Supergroup
 - `public Supergroup(String name, String id, Hashtable<String, Subgroup> subgroups)`: Konstruktor für **VORHANDENE** Supergroup
 
-## `class Subgroup`
+## `class Subgroup` ([Issue](https://github.com/atalantus/Wokabel-App/issues/8))
 Eine Gruppe für bestimmte Vokabeln.
 <br>z.B. Eine bestimmte Englisch Unit.
 ### Attribute
