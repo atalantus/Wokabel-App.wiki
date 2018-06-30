@@ -4,4 +4,5 @@
 * [**GitHub**](https://github.com/atalantus/Wokabel-App/wiki/Getting-Started-%7C-GitHub)
 ### Dokumentation
 * [**Klassen**](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen)
+* [**Activities**](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities)
 * [**Code Konventionen**](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Code-Konventionen)
