@@ -12,7 +12,7 @@ Ein Wiki in dem ihr viele nützliche Sachen finden könnt.
 * [`class Supergroup`](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen#class-supergroup)
 * [`class Subgroup`](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen#class-subgroup)
 ### Database
-* [Info](https://github.com/atalantus/Wokabel-App/wiki/Database#database)
+* [Info](https://github.com/atalantus/Wokabel-App/wiki/Database#info)
 * [Methods](https://github.com/atalantus/Wokabel-App/wiki/Database#methods)
 * [Structure](https://github.com/atalantus/Wokabel-App/wiki/Database#the-structure)
 ### Activities
