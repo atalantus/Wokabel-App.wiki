@@ -29,7 +29,7 @@ To work with the Database you have to create a `DatabaseAdapter`.
 * void insertSupergroup([Supergroup](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen#class-supergroup) supergroup)
 
 
-## The structure:
+## Structure:
 
 ![Structure:](https://cdn.discordapp.com/attachments/448459782324748288/464905602255159296/graph1.png)
 
