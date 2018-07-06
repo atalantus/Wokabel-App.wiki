@@ -1,4 +1,4 @@
-# Database
+## Info
 The Database is based on [Room](https://developer.android.com/topic/libraries/architecture/room).
 The class :`DatabaseAdapter.java` is the access-class to the database.
 
