@@ -1,7 +1,12 @@
 # Database
 The Database is based on [Room](https://developer.android.com/topic/libraries/architecture/room).
+The class :`DatabaseAdapter.java` is the access-class to the database.
+
+To work with the Database you have to create a `DatabaseAdapter`.
+
 
 ## Methods:
+* `(Constructor)` DatabaseAdapter([Application](https://developer.android.com/reference/android/app/Application) application)
 * [LiveData](https://developer.android.com/topic/libraries/architecture/livedata)<[List](https://docs.oracle.com/javase/8/docs/api/java/util/List.html)<[Vocable](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen#class-vocable)>> getAllVocables()
 
 * [LiveData](https://developer.android.com/topic/libraries/architecture/livedata)<[List](https://docs.oracle.com/javase/8/docs/api/java/util/List.html)<[Subgroup](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen#class-subgroup)>> getAllSubgroups()
