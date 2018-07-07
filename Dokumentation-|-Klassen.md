@@ -45,11 +45,11 @@ Die Einstellungen, die lokal gespeichert werden.
 - `public void setString(String key, String value)`: setzt ein Key-Value-pair in der lokalen Datenspeicherung. value muss vom Typ String sein.
 - `public void setInt(String key, int value)`: setzt ein Key-Value-pair in der lokalen Datenspeicherung. value muss vom Typ int sein.
 - `public void setBoolean(String key, boolean value)`: setzt ein Key-Value-pair in der lokalen Datenspeicherung. value muss vom Typ boolean sein.
--`public String getString(String key)`
--`public int getInt(String key)`
--`public boolean getBoolean(String key)`
--`public void clear(String key)`: entfernt die Daten zugehörig zum key aus den SharedPreferences
--`public void clear()`: entfernt sämtliche Daten aus den SharedPreferences
+- `public String getString(String key)`
+- `public int getInt(String key)`
+- `public boolean getBoolean(String key)`
+- `public void clear(String key)`: entfernt die Daten zugehörig zum key aus den SharedPreferences
+- `public void clear()`: entfernt sämtliche Daten aus den SharedPreferences
 
 ## `class SettingsDefault` ([Issue](https://github.com/atalantus/Wokabel-App/issues/31))
 Enthält alle Standardwerte der Settings.
