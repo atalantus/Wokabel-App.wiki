@@ -32,3 +32,27 @@ Eine Gruppe für bestimmte Vokabeln.
 ### Methoden
 - `public Subgroup(String name, String subgroupid)`: Konstruktor für **NICHT VORHANDENE** Subgroup
 - `public Subgroup(String name, String id, String supergroupid)`: Konstruktor für **VORHANDENE** Subgroup
+
+## `class Settings` ([Issue](https://github.com/atalantus/Wokabel-App/issues/31))
+Die Einstellungen, die lokal gespeichert werden.
+<br>z.B. username = "Max Musterman"
+### Attribute
+- `SharedPreferences sharedPrefs`: die Instanz der SharedPreferences
+- `SharedPreferences.Editor editor`: Der Editor für die SharedPreferences
+### Methoden
+- `private Settings(Context context)`: Konstruktor für Settings
+- `public static Settings getInstance(Context context)`: Gibt eine Instanz von Settings zurück und erzeugt diese, falls noch keine vorhanden ist
+- `public void setString(String key, String value)`: setzt ein Key-Value-pair in der lokalen Datenspeicherung. value muss vom Typ String sein.
+- `public void setInt(String key, int value)`: setzt ein Key-Value-pair in der lokalen Datenspeicherung. value muss vom Typ int sein.
+- `public void setBoolean(String key, boolean value)`: setzt ein Key-Value-pair in der lokalen Datenspeicherung. value muss vom Typ boolean sein.
+-`public String getString(String key)`
+-`public int getInt(String key)`
+-`public boolean getBoolean(String key)`
+-`public void clear(String key)`: entfernt die Daten zugehörig zum key aus den SharedPreferences
+-`public void clear()`: entfernt sämtliche Daten aus den SharedPreferences
+
+## `class SettingsDefault` ([Issue](https://github.com/atalantus/Wokabel-App/issues/31))
+Enthält alle Standardwerte der Settings.
+Key-Value-Pairs:
+- String: "username" = "defaultName"
+- int: "user_xp" = 0
