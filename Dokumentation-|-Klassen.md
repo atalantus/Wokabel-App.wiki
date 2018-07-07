@@ -52,7 +52,7 @@ Die Einstellungen, die lokal gespeichert werden.
 - `public void clear()`: entfernt sämtliche Daten aus den SharedPreferences
 
 ## `class SettingsDefault` ([Issue](https://github.com/atalantus/Wokabel-App/issues/31))
-Enthält alle Standardwerte der Settings.
+Enthält alle Standardwerte der Settings. 
 Key-Value-Pairs:
 - String: "username" = "defaultName"
 - int: "user_xp" = 0
