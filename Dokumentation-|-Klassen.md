@@ -1,3 +1,5 @@
+
+***
 ## `class Vocable` ([Issue](https://github.com/atalantus/Wokabel-App/issues/7))
 Eine Vokabel.
 ### Attribute
@@ -53,6 +55,7 @@ Die Einstellungen, die lokal gespeichert werden.
 
 ## `class SettingsDefault` ([Issue](https://github.com/atalantus/Wokabel-App/issues/31))
 Enthält alle Standardwerte der Settings. 
+
 Key-Value-Pairs:
 - String: "username" = "defaultName"
 - int: "user_xp" = 0
