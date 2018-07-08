@@ -36,8 +36,8 @@ Eine Gruppe für bestimmte Vokabeln.
 - `public Subgroup(String name, String id, String supergroupid)`: Konstruktor für **VORHANDENE** Subgroup
 
 ## `class Settings` ([Issue](https://github.com/atalantus/Wokabel-App/issues/31))
-Die Einstellungen, die lokal gespeichert werden.
-<br>z.B. username = "Max Musterman"
+Schnittstelle zu den [SharedPreferences](https://developer.android.com/training/data-storage/shared-preferences).
+<br>**Normale Benutzung nur über `WokabelApplication.sharedPreferences`!**
 ### Attribute
 - `SharedPreferences sharedPrefs`: die Instanz der SharedPreferences
 - `SharedPreferences.Editor editor`: Der Editor für die SharedPreferences
@@ -54,8 +54,4 @@ Die Einstellungen, die lokal gespeichert werden.
 - `public void clear()`: entfernt sämtliche Daten aus den SharedPreferences
 
 ## `class SettingsDefault` ([Issue](https://github.com/atalantus/Wokabel-App/issues/31))
-Enthält alle Standardwerte der Settings. 
-
-Key-Value-Pairs:
-- String: "username" = "defaultName"
-- int: "user_xp" = 0
+Enthält alle Standardwerte der [`Settings`](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen#class-settings-issue). 
