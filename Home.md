@@ -19,6 +19,7 @@ Ein Wiki in dem ihr viele nützliche Sachen finden könnt.
 * [Methods](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Database#methods)
 * [Structure](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Database#structure)
 ### Activities
+* [Launch](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#Launch)
 * [Welcome](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#Welcome)
 * [SubjectSelect](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#subjectselect)
 ### [Code Konventionen](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Code-Konventionen)
