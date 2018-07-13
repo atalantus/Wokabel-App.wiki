@@ -17,3 +17,10 @@ Die Welcome Activity ist die start Activity, wenn der User die App zum ersten ma
 - [**ViewModel**](https://github.com/atalantus/Wokabel-App/issues/32)
 ### Beschreibung
 Die `SubjectSelect` Activity gibt dem User die Möglichkeit eine [Sprache auszuwählen/zu bearbeiten/hinzuzufügen](https://github.com/atalantus/Wokabel-App/issues/19), die [Einstellungen zu ändern](https://github.com/atalantus/Wokabel-App/issues/58) oder sein [Profil einzusehen](https://github.com/atalantus/Wokabel-App/issues/57).
+
+## VocabularyTest Activity
+### Issues
+- [**Activity**]()
+- [**ViewModel**]()
+### Beschreibung
+Kommt noch.
