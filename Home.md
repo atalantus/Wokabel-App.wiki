@@ -14,12 +14,16 @@ Ein Wiki in dem ihr viele nützliche Sachen finden könnt.
 * [`class Settings`](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen#class-settings-issue)
 * [`class SettingsDefault`](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Klassen#class-settingsdefault-issue)
 * [`class VocabularyTest`](https://github.com/atalantus/Wokabel-App/wiki/class-VocabularyTest)
+
+### Activities
+* [Launch](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#launch-activity)
+* [Welcome](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#welcome-activity)
+* [SubjectSelect](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#subjectselect-activity)
+* [VocabularyTest](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#vocabularytest-activity)
+
 ### Database
 * [Info](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Database#info)
 * [Methods](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Database#methods)
 * [Structure](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Database#structure)
-### Activities
-* [Launch](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#Launch)
-* [Welcome](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#Welcome)
-* [SubjectSelect](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#subjectselect)
+
 ### [Code Konventionen](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Code-Konventionen)
