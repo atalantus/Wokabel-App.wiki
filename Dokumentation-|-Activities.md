@@ -2,7 +2,7 @@
 ### Issues
 - [**Activity**](https://github.com/atalantus/Wokabel-App/issues/38)
 ### Beschreibung
-Die Launch Activity entscheidet, welche Activity der User als erstes zu Gesicht bekommt. Dies wird nach dem App Status entschieden. Eine genauere Beschreibung ist [hier](https://github.com/atalantus/Wokabel-App/pull/52) zu finden. 
+Die Launch Activity entscheidet, welche Activity der User als erstes zu Gesicht bekommt. Dies wird nach dem App Status entschieden.
 
 ## Welcome Activity
 ### Issues
