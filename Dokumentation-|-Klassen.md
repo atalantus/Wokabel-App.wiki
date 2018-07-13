@@ -20,9 +20,10 @@ Organisiert mehrere [Subgroup](#subgroup)s.
 ### Attribute
 - `String name`: Der Name/Identifier
 - `String id`: Die ID der Supergroup. Beginnend mit `P[UUID]`
+- `String icon`: Die Icon Ressource ID
 ### Methoden
-- `public Supergroup(String name)`: Konstruktor für **NICHT VORHANDENE** Supergroup
-- `public Supergroup(String name, String id)`: Konstruktor für **VORHANDENE** Supergroup
+- `public Supergroup(String name, String icon)`: Konstruktor für **NICHT VORHANDENE** Supergroup
+- `public Supergroup(String name, String id, String icon)`: Konstruktor für **VORHANDENE** Supergroup
 
 ## `class Subgroup` ([Issue](https://github.com/atalantus/Wokabel-App/issues/8))
 Eine Gruppe für bestimmte Vokabeln.
