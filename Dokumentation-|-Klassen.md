@@ -67,6 +67,8 @@ Der Abfragealgorithmus:
 * `Modes mode:` Der aktuelle Modes (zum Beispiel Key-Value) 
 * `ArrayList<Vocable> randomsorted:` Zufällig sortierte Liste mit allen abzufragenden Vokabeln (je nach Können mit doppelten Vokabln)
 * `Vocable currentVoc`: Aktuell ausgewählte Vocabel 
+* `int timecount:` Zeit, die man für die Abfrage hat (Abhängig von Anzahl der Vokabeln und der Difficulty)
+* `Difficulty dif:` Schwierigkeit in Zeit (NOTIME, EASY, NORMAL, HARD)
 
 ### Methoden 
 * `public VocabularyTest(ArrayList<Vocable> input, Modes testMode):` Konstruktur, mit gewünschter Vocabelliste und gewünschten Abfragemodus 
