@@ -21,6 +21,9 @@ Ein Wiki in dem ihr viele nützliche Sachen finden könnt.
 * [SubjectSelect](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#subjectselect-activity)
 * [VocabularyTest](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#vocabularytest-activity)
 
+### Vokabel-Abfrage
+* [Abfrage-Modi](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Vokabel-Abfrage)
+
 ### Database
 * [Info](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Database#info)
 * [Methods](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Database#methods)
