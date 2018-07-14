@@ -22,7 +22,7 @@ Ein Wiki in dem ihr viele nützliche Sachen finden könnt.
 * [VocabularyTest](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Activities#vocabularytest-activity)
 
 ### Vokabel-Abfrage
-* [Abfrage-Modi](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Vokabel-Abfrage)
+* [Abfrage-Modi](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Vokabel-Abfrage#abfrage-modi)
 
 ### Database
 * [Info](https://github.com/atalantus/Wokabel-App/wiki/Dokumentation-%7C-Database#info)
