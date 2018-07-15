@@ -1,5 +1,5 @@
 ## Abfrage-Modi
-Es gibt verschiedene Abfragemodi, um den Nutzer eine möglich abwechslungsreiche und personalisierte Abfrage zu ermöglichen. Die Abfragemodi sind jetzt noch relativ elementar, könnten aber später noch erweitert werden. 
+Es gibt verschiedene Abfragemodi, um den Nutzer eine möglich abwechslungsreiche und personalisierte Abfrage zu ermöglichen. Die Abfragemodi sind jetzt noch relativ simpel und nicht vielseitig, könnten aber später noch erweitert werden. 
 
 Alle Vokabeln aus der List werden, je nach Level, mehrfach oder einfach hinzugefügt(bei geringen Level - man kann die Vokabel nicht so gut - mehrfach, bei hohen Level - man kann die Vokabel einfach). Außerdem werden sie in zufälliger Reihenfolge abgefragt, da sich der Nutzer die Antworten nicht durch die Reihenfolge merken kann.
 ### Key -> Value
